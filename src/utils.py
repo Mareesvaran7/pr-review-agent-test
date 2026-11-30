@@ -2,7 +2,6 @@
 
 
 def normalize_email(email):
-    """Return the email trimmed and lower-cased."""
     return email.strip().lower()
 
 
