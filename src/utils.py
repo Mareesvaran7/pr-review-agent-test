@@ -2,15 +2,14 @@
 
 
 def normalize_email(email):
-    """Return the email trimmed and lower-cased."""
     return email.strip().lower()
 
 
-def format_amount(amount):
+def format_amount(amount, currency):
     """Format a money amount with two decimals."""
     return f"{amount:.2f}"
 
 
 def make_id(prefix, number):
     """Build an id such as 'user-1'."""
-    return f"{prefix}-{number}"
+    return f"{prefix}_{number}"
