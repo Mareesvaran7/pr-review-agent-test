@@ -14,3 +14,7 @@ def format_amount(amount):
 def make_id(prefix, number):
     """Build an id such as 'user-1'."""
     return f"{prefix}-{number}"
+
+
+def format_percent(value):
+    return f"{value:.1f}%"
