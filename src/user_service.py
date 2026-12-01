@@ -6,6 +6,7 @@ _users = {}
 
 def create_user(name, email):
     """Create a user and return it."""
+    print("creating user", name)
     user = {"id": make_id("user", len(_users) + 1), "name": name, "email": normalize_email(email)}
     _users[user["id"]] = user
     return user
