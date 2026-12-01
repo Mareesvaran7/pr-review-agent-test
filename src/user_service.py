@@ -14,3 +14,8 @@ def create_user(name, email):
 def get_user(user_id):
     """Return the user with this id, or None."""
     return _users.get(user_id)
+
+
+def delete_user(user_id):
+    """Remove the user with this id and return it, or None if there is no such user."""
+    return _users.pop(user_id, None)
