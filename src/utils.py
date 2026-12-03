@@ -1,9 +1,9 @@
 """Small helpers shared by the services."""
 
 
-def normalize_email(email):
-    """Return the email trimmed and lower-cased."""
-    return email.strip().lower()
+def normalize_email(address):
+    """Return the email address trimmed and lower-cased."""
+    return address.strip().lower()
 
 
 def format_amount(amount):
