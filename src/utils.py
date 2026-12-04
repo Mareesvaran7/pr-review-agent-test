@@ -11,6 +11,6 @@ def format_amount(amount):
     return f"{amount:.2f}"
 
 
-def make_id(prefix, number):
+def make_id(prefix, number, sep="-"):
     """Build an id such as 'user-1'."""
-    return f"{prefix}-{number}"
+    return f"{prefix}{sep}{number}"

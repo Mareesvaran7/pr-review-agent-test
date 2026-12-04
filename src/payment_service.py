@@ -8,4 +8,4 @@ def charge(user_id, amount):
     user = get_user(user_id)
     if user is None:
         raise ValueError("unknown user")
-    return {"id": make_id("pay", 1), "user": user["id"], "amount": format_amount(amount)}
+    return {"id": make_id("pay", 1), "user_id": user["id"], "amount": format_amount(amount)}
